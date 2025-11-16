@@ -1,0 +1,89 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+coverage.xml
+*.cover
+.hypothesis/
+
+# Jupyter
+.ipynb_checkpoints
+*.ipynb
+
+# Data files
+*.bam
+*.bam.bai
+*.vcf
+*.vcf.gz
+*.fastq
+*.fastq.gz
+*.fasta
+*.fa
+*.bed
+data/
+datasets/
+
+# Benchmarking results
+benchmarks/results/
+benchmarks/figures/
+*.png
+*.pdf
+*.svg
+
+# Logs
+*.log
+logs/
+
+# R (for comparison)
+.Rhistory
+.RData
+.Rproj.user
+
+# MacOS
+.DS_Store
+
+# Temporary files
+tmp/
+temp/
+*.tmp

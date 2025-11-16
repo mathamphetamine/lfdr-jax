@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite both this implementation and the original paper."
+type: software
+title: "lfdr-snv: JAX-accelerated Python implementation of LFDR variant calling"
+version: 0.1.0
+date-released: 2024-11-16
+repository-code: "https://github.com/mathamphetamine/lfdr-jax"
+license: MIT
+authors:
+  - family-names: Gupta
+    given-names: Aryan
+    email: aryangupta@iitb.ac.in
+    affiliation: Indian Institute of Technology Bombay
+  - family-names: Dubey
+    given-names: Prabhat
+    email: prabhatdotdubey@iitb.ac.in
+    affiliation: Indian Institute of Technology Bombay
+  - family-names: Dhanavath
+    given-names: Vamshi
+    email: 22b3322@iitb.ac.in
+    affiliation: Indian Institute of Technology Bombay
+keywords:
+  - bioinformatics
+  - variant-calling
+  - genomics
+  - empirical-bayes
+  - jax
+  - machine-learning
+references:
+  - type: article
+    title: "Empirical Bayes single nucleotide variant-calling for next-generation sequencing data"
+    authors:
+      - family-names: Karimnezhad
+        given-names: Ali
+      - family-names: Perkins
+        given-names: "Theodore J"
+    journal: "Scientific Reports"
+    volume: 14
+    issue: 1
+    year: 2024
+    pages: 1550
+    doi: 10.1038/s41598-024-51958-z

@@ -49,7 +49,8 @@ coverage.xml
 
 # Jupyter
 .ipynb_checkpoints
-*.ipynb
+# Allow notebooks in examples/ and docs/
+# *.ipynb
 
 # Data files
 *.bam
